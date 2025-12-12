@@ -1,0 +1,31 @@
+# SmartLead - AI-Powered Lead Summarizer
+# Core dependencies
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# NLP and ML
+transformers>=4.30.0
+torch>=2.0.0
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+
+# Optional: For Ollama support
+# ollama>=0.1.0
+
+# Database
+# SQLite is included with Python, no extra package needed
+
+# Web UI
+streamlit>=1.28.0
+
+# Utilities
+python-dateutil>=2.8.2
+
+# Development (optional)
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0
+
+

@@ -1,0 +1,28 @@
+[
+  {
+    "text": "Hi, my name is John Smith and I work at TechCorp Inc. I'm very interested in learning more about your product. Could you please send me pricing information? I'm particularly interested in the enterprise plan. Thank you!"
+  },
+  {
+    "text": "Hello,\n\nI'm Sarah Johnson from DataSolutions LLC. We've been experiencing some issues with our current system and are looking for alternatives. Your platform seems promising. Can someone from your team reach out to discuss how we might integrate your solution?\n\nBest regards,\nSarah Johnson\nsarah.johnson@datasolutions.com"
+  },
+  {
+    "text": "Dear Sales Team,\n\nI'm frustrated with the current service we're using. It's been down multiple times this month and we've lost important data. We need a more reliable solution ASAP. Please send me information about your enterprise pricing and availability.\n\nRegards,\nMichael Chen\nmchen@enterprise.com\nEnterprise Solutions Group"
+  },
+  {
+    "text": "Hi there!\n\nI'm excited to learn about partnership opportunities with your company. We're a reseller looking to add your products to our portfolio. Could we schedule a call to discuss potential collaboration?\n\nLooking forward to hearing from you,\nEmily Rodriguez\nPartnership Manager\nemily@resellerpro.com"
+  },
+  {
+    "text": "Subject: Support Request\n\nHello Support Team,\n\nI'm having trouble logging into my account. I keep getting an error message that says 'Invalid credentials' but I'm sure I'm using the correct password. Can you help me resolve this issue?\n\nThanks,\nDavid Kim\ndavid.kim@example.com"
+  },
+  {
+    "text": "Good morning,\n\nI'm Robert Williams from Innovation Labs. We're evaluating several solutions for our Q4 implementation. Your product looks great! I'd love to schedule a demo and get a quote for 50 licenses.\n\nBest,\nRobert\nrobert.williams@innolabs.com"
+  },
+  {
+    "text": "Hi,\n\nI need help understanding how to use the API. The documentation seems incomplete and I'm stuck on authentication. Can someone provide more detailed examples?\n\nThanks,\nLisa Anderson\nlisa@devcompany.com"
+  },
+  {
+    "text": "Hello Sales,\n\nWe're a startup looking for affordable pricing options. What's your entry-level plan? We have about 10 users and a limited budget. Are there any discounts available for startups?\n\nRegards,\nJames Taylor\njames@startup.io"
+  }
+]
+
+
